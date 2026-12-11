@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aditya Giri — CSBS undergraduate and aspiring software engineer.">
+<title>Aditya Giri | Portfolio</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--text:#edf3fb;--muted:#a9b8cc;--accent:#62b6ff;--line:#263750}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1050px,92%);margin:auto}
+header{position:sticky;top:0;background:#0b1220f2;border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0;gap:16px}.brand{font-weight:bold;color:var(--text)}.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--muted);font-size:.9rem}
+.hero{padding:78px 0 55px;display:grid;grid-template-columns:1.5fr .8fr;gap:30px;align-items:center}.eyebrow{color:var(--accent);font-size:.8rem;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,6vw,4.2rem);line-height:1.08;margin:12px 0}.hero p,.muted{color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{padding:10px 16px;border:1px solid var(--accent);border-radius:8px;color:var(--text);font-weight:bold}.primary{background:var(--accent);color:#071321}
+.profile,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.initials{width:72px;height:72px;border-radius:16px;background:#1f4264;display:grid;place-items:center;font-size:2rem;font-weight:bold;color:#b9e0ff}
+section{padding:36px 0}.section-title{font-size:1.65rem;margin:0 0 18px}.section-title:after{content:"";display:block;width:45px;height:3px;background:var(--accent);margin-top:7px}
+.about{max-width:850px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card h3{margin:0 0 7px;font-size:1.08rem}.card p{color:var(--muted);font-size:.94rem;margin:0 0 10px}
+.skills-group{margin-bottom:13px}.skills-group strong{display:block;margin-bottom:7px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:.82rem;color:#c8d8e9;background:#1a2b43;border:1px solid #2a405e;padding:4px 9px;border-radius:20px}
+.links{display:flex;gap:18px;flex-wrap:wrap}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:55px}.grid{grid-template-columns:1fr}.navlinks{gap:10px}.navlinks a{font-size:.8rem}}
+</style></head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">ADITYA GIRI</a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<div class="wrap hero" id="home"><div><div class="eyebrow">Computer Science &amp; Business Systems</div><h1>Hi, I'm Aditya Giri.</h1><p>I'm a second-year B.Tech student at Madhav Institute of Technology &amp; Science (MITS), Gwalior, aspiring to become a Software Engineer. I'm interested in software engineering, web development, data structures and algorithms, and building practical projects.</p><div class="actions"><a class="btn primary" href="#projects">View My Projects</a><a class="btn" href="mailto:giriaditya856@gmail.com">Contact Me</a></div></div><aside class="profile"><div class="initials">AG</div><h2>Aditya Giri</h2><p class="muted">Second-year B.Tech, Computer Science &amp; Business Systems<br>MITS Gwalior · 2025–2029<br>First-year CGPA: 8.26</p></aside></div>
+<section id="about" class="wrap"><h2 class="section-title">About Me</h2><p class="about">I am a second-year Computer Science and Business Systems (CSBS) student at MITS Gwalior with a foundation in C++, Python and JavaScript. I practise problem-solving through LeetCode and continue to build my understanding of web development and core computer science concepts. I enjoy learning by building projects and collaborating with others on practical technical work.</p></section>
+<section id="skills" class="wrap"><h2 class="section-title">Skills</h2><div class="card">
+<div class="skills-group"><strong>Programming Languages</strong><div class="tags"><span class="tag">C++</span><span class="tag">Python</span><span class="tag">JavaScript</span></div></div>
+<div class="skills-group"><strong>Web Technologies</strong><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+<div class="skills-group"><strong>Core CS</strong><div class="tags"><span class="tag">Data Structures &amp; Algorithms</span><span class="tag">Problem Solving</span><span class="tag">Debugging</span><span class="tag">Logic Building</span></div></div>
+<div class="skills-group"><strong>Database &amp; Tools</strong><div class="tags"><span class="tag">MySQL</span><span class="tag">GitHub</span><span class="tag">LeetCode</span></div></div>
+<div class="skills-group"><strong>Robotics &amp; Embedded Systems</strong><div class="tags"><span class="tag">Arduino</span><span class="tag">Robotics</span><span class="tag">HC-SR04 Ultrasonic Sensor</span><span class="tag">Sensor Interfacing</span><span class="tag">Motor Driver &amp; DC Motor Control</span><span class="tag">Hardware Integration</span></div></div>
+</div></section>
+<section id="projects" class="wrap"><h2 class="section-title">Projects &amp; Technical Experience</h2><div class="grid">
+<article class="card"><h3>The Equilibrium Point — Browser-Based Game</h3><p>Developed an interactive browser game using HTML, CSS and JavaScript, implementing scoring, levels and randomized gameplay. Deployed on GitHub Pages.</p><a href="https://adityagiri2006.github.io/The-Equilibrium-Point-Game/" target="_blank" rel="noopener">View Live Project ↗</a></article>
+<article class="card"><h3>AI-Powered Smart Tourist Safety System</h3><p>Developed for Smart India Hackathon 2026; Internal Round Winner. The project is ongoing.</p><div class="tags"><span class="tag">React.js</span><span class="tag">Tailwind CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Socket.io</span><span class="tag">Leaflet.js API</span></div></article>
+<article class="card"><h3>Arduino-Based Obstacle Avoiding Robot Car</h3><p>Team-based NEC Robotics project using Arduino, an HC-SR04 ultrasonic sensor, a motor driver and DC gear motors to detect and navigate around obstacles. Worked on sensor integration, obstacle detection and motor control.</p></article>
+<article class="card"><h3>LeetCode Problem Solving</h3><p>Ongoing practice to strengthen understanding of algorithms, iteration, debugging and data structures.</p><a href="https://leetcode.com/u/6yYzoe9kY8/" target="_blank" rel="noopener">View LeetCode Profile ↗</a></article>
+</div></section>
+<section id="achievements" class="wrap"><h2 class="section-title">Achievements &amp; Participation</h2><div class="card"><p><strong>Smart India Hackathon (SIH) 2025:</strong> Participant in the national open innovation hackathon organized by the Government of India.</p><p><strong>Smart India Hackathon (SIH) 2026:</strong> Internal Round Winner with the AI-powered Smart Tourist Safety System (ongoing).</p><p><strong>Academic:</strong> First-year CGPA of 8.26 in B.Tech at MITS Gwalior.</p></div></section>
+<section id="contact" class="wrap"><h2 class="section-title">Contact</h2><p class="about">I'm interested in learning opportunities, collaborative projects and internships where I can continue developing my technical skills.</p><div class="links"><a href="mailto:giriaditya856@gmail.com">Email</a><a href="https://www.linkedin.com/in/aditya-giri-80384a228/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/AdityaGiri2006" target="_blank" rel="noopener">GitHub</a><a href="https://leetcode.com/u/6yYzoe9kY8/" target="_blank" rel="noopener">LeetCode</a></div></section>
+</main><footer><div class="wrap">© 2026 Aditya Giri · Built with HTML and CSS</div></footer></body></html>
